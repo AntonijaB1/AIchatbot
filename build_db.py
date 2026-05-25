@@ -1,3 +1,6 @@
+#za izradu vektorske baze
+#na nacin da ucitava podatke iz faq.json, pretvara pitanje i odgovot u jedan tekstualni dokument, embedding model pretvara taj tekst u numericki vektor, pa se vektori sptemaju u ChromaDB, pa chatbot onda moze pretrazit tu bazu po znacenju
+#radi za semantic search
 import json
 import chromadb
 from sentence_transformers import SentenceTransformer

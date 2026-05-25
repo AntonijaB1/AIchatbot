@@ -1,66 +1,194 @@
+ <!-- definira strukturu frontenda bota, tu je zaglavlje s naslovom asistenta, rpostora za prikaz poruka, input polja za korisnicka pitanja i gumba za slanja poruke-->
 <!DOCTYPE html>
-<html lang="hr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FESB AI Asistent</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+<!-- govori browseru da koristimo HTML5 -->
 
+<html lang="hr">
+<!-- početak HTML dokumenta -->
+<!-- lang="hr" označava da je stranica na hrvatskom jeziku -->
+
+<head>
+
+    <!-- postavljanje encodinga znakova -->
+    <!-- omogućava prikaz hrvatskih slova č, ć, ž, š, đ -->
+    <meta charset="UTF-8">
+
+    <!-- omogućava responsive prikaz na mobitelima -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- naslov koji se prikazuje na tabu browsera -->
+    <title>FESB AI Asistent</title>
+
+    <!-- povezivanje CSS datoteke -->
+    <!-- style.css definira izgled stranice -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+<!-- sav sadržaj unutar body taga korisnik vidi na stranici -->
+
+
+    <!-- glavni container cijele aplikacije -->
     <div class="app-container">
-        <!-- Glavni dio za Chat (Sada preko cijelog ekrana) -->
+
+
+        <!-- glavni dio chat aplikacije -->
         <main class="chat-container">
-            <!-- Zaglavlje chata -->
+
+
+            <!-- zaglavlje chata -->
             <header class="chat-header">
+
+                <!-- avatar AI asistenta -->
                 <div class="avatar">AI</div>
+
+                <!-- naslov i podnaslov -->
                 <div>
+
+                    <!-- glavni naslov -->
                     <h3>Asistent za studentska pitanja</h3>
-                    <p class="subtitle">Odgovara na temelju službenih podataka FESB-a</p>
+
+                    <!-- manji opis ispod naslova -->
+                    <p class="subtitle">
+                        Odgovara na temelju službenih podataka FESB-a
+                    </p>
+
                 </div>
+
             </header>
 
-            <!-- Prozor s porukama -->
+
+
+            <!-- sekcija u kojoj se prikazuju sve poruke -->
             <section class="chat-messages">
-                <!-- Poruka bota -->
+
+
+                <!-- BOT PORUKA -->
                 <div class="message bot">
+
+                    <!-- sadržaj poruke -->
                     <div class="message-content">
-                        Pozdrav! Ja sam tvoj AI asistent. Možeš me pitati bilo što vezano uz upise, participacije, ECTS bodove ili dokumentaciju na FESB-u. Kako ti mogu pomoći danas?
+
+                        Pozdrav! Ja sam tvoj AI asistent.
+                        Možeš me pitati bilo što vezano uz upise,
+                        participacije, ECTS bodove ili dokumentaciju na FESB-u.
+                        Kako ti mogu pomoći danas?
+
                     </div>
+
+                    <!-- vrijeme poruke -->
                     <span class="message-time">16:10</span>
+
                 </div>
 
-                <!-- Poruka korisnika -->
+
+
+                <!-- USER PORUKA -->
                 <div class="message user">
+
+                    <!-- sadržaj korisničke poruke -->
                     <div class="message-content">
+
                         Kolika je cijena participacije ako ponavljam godinu?
+
                     </div>
+
+                    <!-- vrijeme poruke -->
                     <span class="message-time">16:11</span>
+
                 </div>
 
-                <!-- Poruka bota -->
+
+
+                <!-- BOT ODGOVOR -->
                 <div class="message bot">
+
+                    <!-- sadržaj odgovora -->
                     <div class="message-content">
-                        Participacija iznosi <strong>1.062 €</strong> za studente koji ponavljaju predmet treći put, studiraju dulje od propisanog trajanja studija (+1 godina) ili su ostvarili manje od 40 ECTS bodova u prethodnoj akademskoj godini.
+
+                        Participacija iznosi
+                        <strong>1.062 €</strong>
+
+                        za studente koji ponavljaju predmet treći put,
+                        studiraju dulje od propisanog trajanja studija (+1 godina)
+                        ili su ostvarili manje od 40 ECTS bodova
+                        u prethodnoj akademskoj godini.
+
                     </div>
+
+                    <!-- vrijeme poruke -->
                     <span class="message-time">16:11</span>
+
                 </div>
+
             </section>
 
-            <!-- Input polje za slanje -->
+
+
+            <!-- donji dio stranice -->
+            <!-- input polje i send button -->
             <footer class="chat-input-area">
-                <form class="input-form" onsubmit="event.preventDefault();">
-                    <input type="text" placeholder="Postavi pitanje o upisima ili studiju..." class="message-input">
-                    <button type="submit" class="send-button">
-                        <svg viewBox="0 0 24 24" width="24" height="24">
-                            <path fill="currentColor" d="M2,21L23,12L2,3V10L17,12L2,14V21Z" />
+
+
+                <!-- forma za slanje poruke -->
+                <form
+                    class="input-form"
+
+                    <!-- sprječava refresh stranice -->
+                    onsubmit="event.preventDefault();"
+                >
+
+                    <!-- input polje za korisničko pitanje -->
+                    <input
+
+                        type="text"
+
+                        <!-- sivi placeholder tekst -->
+                        placeholder="Postavi pitanje o upisima ili studiju..."
+
+                        class="message-input"
+                    >
+
+
+                    <!-- gumb za slanje -->
+                    <button
+                        type="submit"
+                        class="send-button"
+                    >
+
+                        <!-- SVG ikonica za send -->
+                        <svg
+                            viewBox="0 0 24 24"
+                            width="24"
+                            height="24"
+                        >
+
+                            <!-- oblik ikonice -->
+                            <path
+                                fill="currentColor"
+
+                                d="M2,21L23,12L2,3V10L17,12L2,14V21Z"
+                            />
+
                         </svg>
+
                     </button>
+
                 </form>
+
             </footer>
+
         </main>
+
     </div>
 
 </body>
+
 </html>
-<script src=""script.js"></script>
+
+
+<!-- povezivanje JavaScript datoteke -->
+<!-- script.js dodaje funkcionalnost chatbotu -->
+
+<script src="script.js"></script>
