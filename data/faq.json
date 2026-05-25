@@ -1,0 +1,181 @@
+[
+  {
+    "pitanje": "Koji su uvjeti za upis prve godine stručnog prijediplomskog studija na FESB?",
+    "odgovor": "Pravo upisa imaju kandidati koji su završili srednju školu i položili državnu maturu iz propisanih predmeta za željeni studij. Kandidati moraju ostvariti dovoljan broj bodova za plasman na rang listi.",
+    "metadata": {
+      "studij": "stručni prijediplomski",
+      "godina": "2025/2026",
+      "tip": "uvjeti",
+      "sekcija": "Upis prve godine"
+    },
+    "tagovi": ["stručni prijediplomski", "prva godina", "državna matura", "bodovi", "rang lista"]
+  },
+  {
+    "pitanje": "Koji su koraci za upis prve godine stručnog prijediplomskog studija?",
+    "odgovor": "1. Prijava u sustav Postani student. 2. Odabir studijskih programa. 3. Provjera ispunjenih uvjeta i bodova. 4. Rangiranje na temelju bodova. 5. Potvrda upisa i uplata upisnine.",
+    "metadata": {
+      "studij": "stručni prijediplomski",
+      "rok_upisa": "18.09.2025. - 22.09.2025.",
+      "upisnina": "53,09 €",
+      "tip": "koraci",
+      "sekcija": "Upis prve godine"
+    },
+    "tagovi": ["koraci upisa", "postani student", "upisnina", "prva godina"]
+  },
+  {
+    "pitanje": "Kako se formira rang lista za upis na FESB?",
+    "odgovor": "Rang lista se formira prema ukupnom broju bodova: uspjeh u srednjoj školi, rezultati državne mature i dodatna postignuća. Maksimalan broj bodova je 1000.",
+    "metadata": {
+      "studij": "stručni prijediplomski",
+      "bodovi": "1000",
+      "tip": "rang lista",
+      "sekcija": "Upis prve godine"
+    },
+    "tagovi": ["rang lista", "bodovi", "državna matura", "uspjeh u srednjoj školi"]
+  },
+  {
+    "pitanje": "Koju dokumentaciju treba pripremiti za online upis?",
+    "odgovor": "Potrebno je digitalno pripremiti: fotografiju studenta (300x300 px, JPG), potvrdu o uplati upisnine, potvrdu o participaciji (ako je primjenjivo), rodni list, domovnicu i potvrdu o prebivalištu.",
+    "metadata": {
+      "studij": "stručni prijediplomski",
+      "tip": "dokumentacija",
+      "sekcija": "Dokumentacija"
+    },
+    "tagovi": ["dokumenti", "fotografija", "upisnina", "participacija", "prebivalište"]
+  },
+  {
+    "pitanje": "Kolika je participacija za studente koji ponavljaju godinu ili imaju manje od 40 ECTS bodova?",
+    "odgovor": "Participacija iznosi 1.062 € za studente koji ponavljaju predmet treći put, studiraju dulje od propisanog trajanja +1 godinu ili imaju manje od 40 ECTS bodova u prethodnoj godini.",
+    "metadata": {
+      "studij": "svi studiji",
+      "tip": "participacija",
+      "godina": "2025/2026",
+      "sekcija": "Participacija"
+    },
+    "tagovi": ["participacija", "ponavljanje", "ECTS", "cijena"]
+  },
+  {
+    "pitanje": "Kako studenti s drugih fakulteta mogu provjeriti uvjete za prijelaz na FESB?",
+    "odgovor": "Studenti mogu provjeriti izvedbeni plan kolegija, sadržaj, ishode učenja i ECTS bodove u sustavu FESB Nastava. Na temelju toga mogu procijeniti ispunjavaju li uvjete za prijelaz.",
+    "metadata": {
+      "studij": "prijelaz",
+      "tip": "provjera uvjeta",
+      "rok": "9.09.2025.",
+      "sekcija": "Prijelaz s drugih fakulteta"
+    },
+    "tagovi": ["prijelaz", "izvedbeni plan", "ECTS", "provjera uvjeta"]
+  },
+  {
+    "pitanje": "Kako izgleda upis više godine studija na FESB?",
+    "odgovor": "Studenti koji upisuju višu godinu (2. ili 3.) ili ponavljaju prvu godinu upis obavljaju putem ISVU Studomat modula. Pravo na upis se automatski provjerava prema položenim kolegijima i ECTS bodovima.",
+    "metadata": {
+      "studij": "viša godina",
+      "tip": "upis viša godina",
+      "sekcija": "Viša godina"
+    },
+    "tagovi": ["viša godina", "ponovni upis", "ISVU", "ECTS"]
+  },
+  {
+    "pitanje": "Koje su opcije upisa na diplomski studij FESB-a?",
+    "odgovor": "Pravo upisa imaju studenti koji su završili odgovarajući sveučilišni diplomski ili integrirani prijediplomski i diplomski studij. Upis se obavlja online, a potrebno je dostaviti diplomu, potvrdu o položenim ispitima i ostalu dokumentaciju.",
+    "metadata": {
+      "studij": "diplomski",
+      "tip": "uvjeti",
+      "sekcija": "Diplomski studij"
+    },
+    "tagovi": ["diplomski", "uvjeti", "diploma", "online upis"]
+  },
+  {
+    "pitanje": "Što je potrebno za online upis na diplomski studij?",
+    "odgovor": "Studenti trebaju: digitalnu fotografiju, potvrdu o upisu i uplati participacije, kopiju diplome i potvrdu o ispunjenim ECTS bodovima, te ostale dokumente prema uputama FESB-a.",
+    "metadata": {
+      "studij": "diplomski",
+      "tip": "dokumentacija",
+      "sekcija": "Diplomski studij"
+    },
+    "tagovi": ["diplomski", "dokumenti", "fotografija", "participacija", "ECTS"]
+  },
+  {
+    "pitanje": "Koji su uvjeti za upis prve godine sveučilišnog prijediplomskog studija?",
+    "odgovor": "Pravo upisa imaju kandidati koji su završili srednju školu i položili državnu maturu iz propisanih predmeta. Bodovi se računaju na temelju uspjeha u srednjoj školi i rezultata mature.",
+    "metadata": {
+      "studij": "sveučilišni prijediplomski",
+      "godina": "2025/2026",
+      "tip": "uvjeti",
+      "sekcija": "Upis prve godine"
+    },
+    "tagovi": ["sveučilišni prijediplomski", "prva godina", "državna matura", "bodovi"]
+  },
+  {
+    "pitanje": "Koji su koraci upisa prve godine sveučilišnog prijediplomskog studija?",
+    "odgovor": "1. Registracija u sustavu Postani student. 2. Odabir programa. 3. Provjera uvjeta. 4. Rangiranje prema bodovima. 5. Potvrda upisa i uplata upisnine.",
+    "metadata": {
+      "studij": "sveučilišni prijediplomski",
+      "godina": "2025/2026",
+      "tip": "koraci",
+      "sekcija": "Upis prve godine"
+    },
+    "tagovi": ["koraci upisa", "postani student", "upisnina", "prva godina"]
+  },
+  {
+    "pitanje": "Kako provjeriti koliko bodova kandidat ima za rang listu?",
+    "odgovor": "Bodovi se mogu provjeriti u sustavu Postani student nakon unosa rezultata državne mature i srednjoškolskog uspjeha. Rang lista se automatski formira prema broju bodova.",
+    "metadata": {
+      "studij": "sveučilišni prijediplomski",
+      "tip": "bodovi i rang lista",
+      "sekcija": "Upis prve godine"
+    },
+    "tagovi": ["bodovi", "rang lista", "državna matura", "srednja škola"]
+  },
+  {
+    "pitanje": "Koji su uvjeti za upis viših godina sveučilišnog studija?",
+    "odgovor": "Student mora imati položene kolegije i ECTS bodove iz prethodnih godina sukladno studijskom programu. Upis se obavlja putem ISVU Studomat modula.",
+    "metadata": {
+      "studij": "viša godina sveučilišni",
+      "tip": "uvjeti",
+      "sekcija": "Viša godina"
+    },
+    "tagovi": ["viša godina", "uvjeti", "ISVU", "ECTS"]
+  },
+  {
+    "pitanje": "Što je potrebno za ponovni upis prve godine?",
+    "odgovor": "Student koji ponovno upisuje prvu godinu mora se prijaviti u ISVU Studomat, provjeriti koliko ECTS bodova ima i izvršiti upis online. Upis se obavlja u cijelosti na daljinu.",
+    "metadata": {
+      "studij": "ponovni upis",
+      "tip": "upis",
+      "godina": "2025/2026",
+      "sekcija": "Ponovni upis"
+    },
+    "tagovi": ["ponovni upis", "prva godina", "ISVU", "online upis"]
+  },
+  {
+    "pitanje": "Koje su sve online obaveze studenta za upis na FESB?",
+    "odgovor": "Student treba: prijaviti se u ISVU, potvrditi podatke, dostaviti digitalnu fotografiju, platiti upisninu i/ili participaciju, te potvrditi sve potrebne dokumente.",
+    "metadata": {
+      "studij": "svi studiji",
+      "tip": "online upis",
+      "sekcija": "Online upis"
+    },
+    "tagovi": ["online upis", "ISVU", "fotografija", "upisnina", "participacija"]
+  },
+  {
+    "pitanje": "Što je potrebno za upis specijalističkog ili doktorskog studija?",
+    "odgovor": "Potrebno je završiti odgovarajući diplomski ili integrirani prijediplomski i diplomski studij, dostaviti diplomu, potvrdu o ECTS bodovima i sve dodatne dokumente prema uputama FESB-a.",
+    "metadata": {
+      "studij": "specijalistički/doktorski",
+      "tip": "uvjeti",
+      "sekcija": "Specijalistički/Doktorski"
+    },
+    "tagovi": ["specijalistički", "doktorski", "uvjeti", "diploma", "ECTS"]
+  },
+  {
+    "pitanje": "Kako studenti provjeravaju ispunjavanje uvjeta za prijelaz na FESB?",
+    "odgovor": "Provjeravaju izvedbeni plan, ishode učenja i ECTS bodove prethodnog fakulteta, te potvrde mogu li biti priznati kolegiji na FESB-u.",
+    "metadata": {
+      "studij": "prijelaz s drugih fakulteta",
+      "tip": "provjera uvjeta",
+      "sekcija": "Prijelaz s drugih fakulteta"
+    },
+    "tagovi": ["prijelaz", "izvedbeni plan", "ECTS", "provjera uvjeta"]
+  }
+]

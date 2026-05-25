@@ -1,0 +1,172 @@
+/* Osnovni reseti */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Glavni kontejner aplikacije */
+.app-container {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    background-color: #ffffff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+/* Glavni prozor za chat */
+.chat-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: #f8fafc;
+}
+
+/* Zaglavlje chata */
+.chat-header {
+    padding: 20px 25px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.avatar {
+    width: 45px;
+    height: 45px;
+    background-color: #0284c7; /* FESB plava nijansa */
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.chat-header h3 {
+    font-size: 1.1rem;
+    color: #0f172a;
+    font-weight: 600;
+}
+
+.subtitle {
+    font-size: 0.85rem;
+    color: #64748b;
+}
+
+/* Dio s porukama */
+.chat-messages {
+    flex: 1;
+    padding: 25px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Pojedinačna poruka */
+.message {
+    display: flex;
+    flex-direction: column;
+    max-width: 65%;
+}
+
+.message.bot {
+    align-self: flex-start;
+}
+
+.message.user {
+    align-self: flex-end;
+}
+
+.message-content {
+    padding: 14px 18px;
+    border-radius: 14px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.message.bot .message-content {
+    background-color: #ffffff;
+    color: #334155;
+    border-bottom-left-radius: 2px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+    border: 1px solid #e2e8f0;
+}
+
+.message.user .message-content {
+    background-color: #0284c7;
+    color: #ffffff;
+    border-bottom-right-radius: 2px;
+}
+
+.message-time {
+    font-size: 0.75rem;
+    color: #94a3b8;
+    margin-top: 5px;
+    padding: 0 5px;
+}
+
+.message.user .message-time {
+    align-self: flex-end;
+}
+
+/* Donji dio s input poljem */
+.chat-input-area {
+    padding: 20px 25px;
+    background-color: #ffffff;
+    border-top: 1px solid #e2e8f0;
+}
+
+.input-form {
+    display: flex;
+    gap: 12px;
+    max-width: 1000px; /* Centriranje i ograničavanje širine inputa na velikim ekranima */
+    margin: 0 auto;
+    width: 100%;
+}
+
+.message-input {
+    flex: 1;
+    padding: 14px 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s;
+    background-color: #f8fafc;
+}
+
+.message-input:focus {
+    border-color: #0284c7;
+    background-color: #ffffff;
+}
+
+.send-button {
+    background-color: #0284c7;
+    color: white;
+    border: none;
+    padding: 0 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.2s;
+}
+
+.send-button:hover {
+    background-color: #0369a1;
+}

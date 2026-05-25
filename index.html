@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FESB AI Asistent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- Glavni dio za Chat (Sada preko cijelog ekrana) -->
+        <main class="chat-container">
+            <!-- Zaglavlje chata -->
+            <header class="chat-header">
+                <div class="avatar">AI</div>
+                <div>
+                    <h3>Asistent za studentska pitanja</h3>
+                    <p class="subtitle">Odgovara na temelju službenih podataka FESB-a</p>
+                </div>
+            </header>
+
+            <!-- Prozor s porukama -->
+            <section class="chat-messages">
+                <!-- Poruka bota -->
+                <div class="message bot">
+                    <div class="message-content">
+                        Pozdrav! Ja sam tvoj AI asistent. Možeš me pitati bilo što vezano uz upise, participacije, ECTS bodove ili dokumentaciju na FESB-u. Kako ti mogu pomoći danas?
+                    </div>
+                    <span class="message-time">16:10</span>
+                </div>
+
+                <!-- Poruka korisnika -->
+                <div class="message user">
+                    <div class="message-content">
+                        Kolika je cijena participacije ako ponavljam godinu?
+                    </div>
+                    <span class="message-time">16:11</span>
+                </div>
+
+                <!-- Poruka bota -->
+                <div class="message bot">
+                    <div class="message-content">
+                        Participacija iznosi <strong>1.062 €</strong> za studente koji ponavljaju predmet treći put, studiraju dulje od propisanog trajanja studija (+1 godina) ili su ostvarili manje od 40 ECTS bodova u prethodnoj akademskoj godini.
+                    </div>
+                    <span class="message-time">16:11</span>
+                </div>
+            </section>
+
+            <!-- Input polje za slanje -->
+            <footer class="chat-input-area">
+                <form class="input-form" onsubmit="event.preventDefault();">
+                    <input type="text" placeholder="Postavi pitanje o upisima ili studiju..." class="message-input">
+                    <button type="submit" class="send-button">
+                        <svg viewBox="0 0 24 24" width="24" height="24">
+                            <path fill="currentColor" d="M2,21L23,12L2,3V10L17,12L2,14V21Z" />
+                        </svg>
+                    </button>
+                </form>
+            </footer>
+        </main>
+    </div>
+
+</body>
+</html>
+<script src=""script.js"></script>
